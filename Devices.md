@@ -5,7 +5,7 @@ Switching stations, converters, and power meters are naturally used on any tier 
 
 # Main sequence
 These devices can be found in any tier, and are upgraded sequentially from lower to higher:
-Electric furnace, Grinder, Compressor, Fuel-powered generator, Solar panel, Battery box.
+Electric furnace, Grinder, Compressor, Fuel-powered generator, Solar panel, Battery box. And, of course, electrical cables.
 
 # Partial sequence
 These devices don't reach HV tier, even though they can be upgraded from LV to MV:
