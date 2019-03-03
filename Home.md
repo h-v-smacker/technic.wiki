@@ -5,3 +5,5 @@ Due to this, within a year the mods have diverged significantly, even though maj
 [Recipe system](https://github.com/h-v-smacker/technic/wiki/Recipes) — for the system of recipes introduces in LFT.
 
 [Device hierarchy](https://github.com/h-v-smacker/technic/wiki/Devices) — for info on the "family tree" of electrical devices in LFT.
+
+[Non-electrical Devices](https://github.com/h-v-smacker/technic/wiki/Non-electrical-Devices) — for a small family of devices that use alternative power sources.
