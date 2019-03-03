@@ -32,6 +32,8 @@ Walking tractor — works as a plough (modes 1,2,3) and harvester (modes 4,5,6).
 
 Planter — plants 2...7 wide row (mode 1...6 respectively) of any seed or similarly working object. Can help build walls, flatten ground, or construct pavements.
 
+Farming tools are geared towards working with Farming Redo mod.
+
 # Prospectors
 
 Regular prospector — a directional radar for a given block type.
