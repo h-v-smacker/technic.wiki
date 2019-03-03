@@ -9,3 +9,5 @@ Due to this, within a year the mods have diverged significantly, even though maj
 [Non-electrical Devices](https://github.com/h-v-smacker/technic/wiki/Non-electrical-Devices) — for a small family of devices that use alternative power sources.
 
 [Collection of power tools](https://github.com/h-v-smacker/technic/wiki/Power-Tools) — for the assortment of tools that use electrical charge instead of breaking down.
+
+[Handheld tools](https://github.com/h-v-smacker/technic/wiki/Handheld-Tools-and-Cans) — tools that have nothing to do with electricity.
