@@ -26,7 +26,6 @@ Music player — plays music. However, since the tracks must be stored on the se
 
 Geothermal generator — produces power created by temperature differences between water and lava.
 
-Hydro generator — produces power from moving water flows.
 
 # MV specialties
 
